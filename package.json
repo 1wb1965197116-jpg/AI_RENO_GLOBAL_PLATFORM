@@ -1,0 +1,12 @@
+{
+  "name": "ai-global-platform-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified dashboard for the user's AI projects",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
