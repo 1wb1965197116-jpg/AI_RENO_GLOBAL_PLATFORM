@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-global-platform-pro
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
