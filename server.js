@@ -41,7 +41,7 @@ const modules = [
   {id:"bb-ai-core",name:"BB AI Core",category:"AI Infrastructure",repo:"bb-ai-core",url:null,deployed:false,description:"Core service; requires database, AI and payment credentials."},
   {id:"env-manager",name:"AI Env V36",category:"Security & Infrastructure",repo:"ai-env-v36",url:null,deployed:false,description:"Encrypted environment manager; requires MongoDB and encryption/auth secrets."},
   {id:"devops-final",name:"AI DevOps Final",category:"Developer Tools",repo:"ai-devops-final",url:null,deployed:false,description:"Admin-protected DevOps project; requires database and admin credentials."},
-  {id:"reno-global",name:"AI Reno Global Platform",category:"Real Estate & Investing",repo:"AI_RENO_GLOBAL_PLATFORM",url:null,deployed:false,description:"Unified platform source repository."}
+  {id:"movie-translator-repo",name:"English Movie Translator Source",category:"Media & Accessibility",repo:"english-movie-translator",url:null,deployed:false,description:"Separate source repository; the currently deployed translator is built from the movie-translator folder in AI-Travel-Hunter-Pro."}
 ];
 
 const mime = {".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".ico":"image/x-icon"};
